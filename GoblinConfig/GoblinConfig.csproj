@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>GoblinConfig</PackageId>
+    <Title>Goblin AVF Configuration Service</Title>
+    <Description>Service for the Goblin AV Framework used to load configuration data into memory.</Description>
+    <Author>2ft. Goblin</Author>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0</AssemblyVersion>
+    <FileVersion>2.0.0</FileVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DocumentationFile>bin\Release\GoblinConfig.xml</DocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\goblin-tools\goblin-tools.csproj" />
+    <ProjectReference Include="..\GoblinDomain\GoblinDomain.csproj" />
+  </ItemGroup>
+
+</Project>

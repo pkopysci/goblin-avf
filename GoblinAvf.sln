@@ -7,6 +7,16 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinAvf", "GoblinAvf\Gobl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "goblin-tools", "goblin-tools\goblin-tools.csproj", "{9D075CDE-1E82-4C99-A83A-764B9467EEEB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinDomain", "GoblinDomain\GoblinDomain.csproj", "{935CE081-55A0-453E-855F-96D6D257F867}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinConfig", "GoblinConfig\GoblinConfig.csproj", "{7AF94C2E-2B36-4BDF-B187-CBA7BDCD92E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinHardware", "GoblinHardware\GoblinHardware.csproj", "{0CC0A8BE-1ECE-454B-8A73-CBA7495EF519}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinApplication", "GoblinApplication\GoblinApplication.csproj", "{F50FCC2F-A6B4-48E2-A848-32CEEB962E16}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoblinUi", "GoblinUi\GoblinUi.csproj", "{E46752A2-69BF-4515-A69B-D5D1E27A888F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +34,25 @@ Global
 		{9D075CDE-1E82-4C99-A83A-764B9467EEEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9D075CDE-1E82-4C99-A83A-764B9467EEEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9D075CDE-1E82-4C99-A83A-764B9467EEEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{935CE081-55A0-453E-855F-96D6D257F867}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{935CE081-55A0-453E-855F-96D6D257F867}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{935CE081-55A0-453E-855F-96D6D257F867}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{935CE081-55A0-453E-855F-96D6D257F867}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AF94C2E-2B36-4BDF-B187-CBA7BDCD92E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AF94C2E-2B36-4BDF-B187-CBA7BDCD92E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AF94C2E-2B36-4BDF-B187-CBA7BDCD92E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AF94C2E-2B36-4BDF-B187-CBA7BDCD92E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CC0A8BE-1ECE-454B-8A73-CBA7495EF519}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CC0A8BE-1ECE-454B-8A73-CBA7495EF519}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CC0A8BE-1ECE-454B-8A73-CBA7495EF519}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CC0A8BE-1ECE-454B-8A73-CBA7495EF519}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F50FCC2F-A6B4-48E2-A848-32CEEB962E16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F50FCC2F-A6B4-48E2-A848-32CEEB962E16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F50FCC2F-A6B4-48E2-A848-32CEEB962E16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F50FCC2F-A6B4-48E2-A848-32CEEB962E16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E46752A2-69BF-4515-A69B-D5D1E27A888F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E46752A2-69BF-4515-A69B-D5D1E27A888F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E46752A2-69BF-4515-A69B-D5D1E27A888F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E46752A2-69BF-4515-A69B-D5D1E27A888F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

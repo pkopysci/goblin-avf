@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>GoblinApplication</PackageId>
+    <Title>Goblin AVF Application/Business Logic Service</Title>
+    <Description>Core business logic and state management for the Goblin AV Framework.</Description>
+    <Author>2ft. Goblin</Author>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0</AssemblyVersion>
+    <FileVersion>2.0.0</FileVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DocumentationFile>bin\Release\GoblinApplication.xml</DocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Crestron.SimplSharp.SDK.ProgramLibrary" Version="2.21.226" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GoblinDomain\GoblinDomain.csproj" />
+    <ProjectReference Include="..\GoblinHardware\GoblinHardware.csproj" />
+  </ItemGroup>
+
+</Project>

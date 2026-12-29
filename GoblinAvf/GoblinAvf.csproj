@@ -17,7 +17,12 @@
     <PackageReference Include="Crestron.SimplSharp.SDK.Program" Version="2.21.226" />
   </ItemGroup>
 
-    <ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\goblin-tools\goblin-tools.csproj" />
+    <ProjectReference Include="..\GoblinApplication\GoblinApplication.csproj" />
+    <ProjectReference Include="..\GoblinConfig\GoblinConfig.csproj" />
+    <ProjectReference Include="..\GoblinDomain\GoblinDomain.csproj" />
+    <ProjectReference Include="..\GoblinHardware\GoblinHardware.csproj" />
+    <ProjectReference Include="..\GoblinUi\GoblinUi.csproj" />
   </ItemGroup>
 </Project>

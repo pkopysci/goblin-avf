@@ -1,0 +1,106 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>GoblinHardware</PackageId>
+    <Title>Goblin AVF Hardware Service</Title>
+    <Description>Device plugin API and instantiation factories for the Goblin AV Framework.</Description>
+    <Author>2ft. Goblin</Author>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0</AssemblyVersion>
+    <FileVersion>2.0.0</FileVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DocumentationFile>bin\Release\GoblinHardware.xml</DocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Crestron.SimplSharp.SDK.ProgramLibrary" Version="2.21.226" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GoblinConfig\GoblinConfig.csproj" />
+    <ProjectReference Include="..\GoblinDomain\GoblinDomain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Crestron.DeviceDrivers.API">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.API.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.Core">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.EntityModel">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.EntityModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.NonSandboxed">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.NonSandboxed.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.SDK">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.SDK.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.Simpl">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.Simpl.dll</HintPath>
+    </Reference>
+    <Reference Include="Crestron.DeviceDrivers.SimplSharpPro">
+      <HintPath>..\dependencies\Crestron.DeviceDrivers.SimplSharpPro.dll</HintPath>
+    </Reference>
+    <Reference Include="CrestronCertifiedDriverResourcesLibrary">
+      <HintPath>..\dependencies\CrestronCertifiedDriverResourcesLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="IrAvReceiver">
+      <HintPath>..\dependencies\IrAvReceiver.dll</HintPath>
+    </Reference>
+    <Reference Include="IrAVSwitcher">
+      <HintPath>..\dependencies\IrAVSwitcher.dll</HintPath>
+    </Reference>
+    <Reference Include="IrBlurayPlayer">
+      <HintPath>..\dependencies\IrBlurayPlayer.dll</HintPath>
+    </Reference>
+    <Reference Include="IrCableBox">
+      <HintPath>..\dependencies\IrCableBox.dll</HintPath>
+    </Reference>
+    <Reference Include="IrDisplay">
+      <HintPath>..\dependencies\IrDisplay.dll</HintPath>
+    </Reference>
+    <Reference Include="IrVideoServer">
+      <HintPath>..\dependencies\IrVideoServer.dll</HintPath>
+    </Reference>
+    <Reference Include="RADAudioMixer">
+      <HintPath>..\dependencies\RADAudioMixer.dll</HintPath>
+    </Reference>
+    <Reference Include="RADAVReceiver">
+      <HintPath>..\dependencies\RADAVReceiver.dll</HintPath>
+    </Reference>
+    <Reference Include="RADBlurayPlayer">
+      <HintPath>..\dependencies\RADBlurayPlayer.dll</HintPath>
+    </Reference>
+    <Reference Include="RADCableBox">
+      <HintPath>..\dependencies\RADCableBox.dll</HintPath>
+    </Reference>
+    <Reference Include="RADCommon">
+      <HintPath>..\dependencies\RADCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="RADDisplay">
+      <HintPath>..\dependencies\RADDisplay.dll</HintPath>
+    </Reference>
+    <Reference Include="RADNetworkSwitch">
+      <HintPath>..\dependencies\RADNetworkSwitch.dll</HintPath>
+    </Reference>
+    <Reference Include="RADPowerController">
+      <HintPath>..\dependencies\RADPowerController.dll</HintPath>
+    </Reference>
+    <Reference Include="RADProTransports">
+      <HintPath>..\dependencies\RADProTransports.dll</HintPath>
+    </Reference>
+    <Reference Include="RADSecuritySystem">
+      <HintPath>..\dependencies\RADSecuritySystem.dll</HintPath>
+    </Reference>
+    <Reference Include="RADVideoServer">
+      <HintPath>..\dependencies\RADVideoServer.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
