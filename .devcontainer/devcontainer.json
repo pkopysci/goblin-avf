@@ -1,0 +1,31 @@
+{
+  "name": ".NET 8 Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
+
+  "containerEnv": {
+    "EnableProjectDataOnBuild": "false",
+    "NUGET_PACKAGES": "/nuget/packages"
+  },
+  "remoteEnv": {
+    "EnableProjectDataOnBuild": "false"
+  },
+
+  "mounts": [
+    "source=nuget-packages,target=/nuget/packages,type=volume"
+  ],
+
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit"
+      ],
+      "settings": {
+        "dotnet.defaultSolution": "GoblinAvf.sln"
+      }
+    }
+  },
+
+  "postCreateCommand": "dotnet restore",
+  "remoteUser": "vscode"
+}
