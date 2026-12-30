@@ -1,0 +1,396 @@
+{
+    "ServerInfo": {
+        "Host": "0.0.0.0",
+        "User": "",
+        "Key": ""
+    },
+    "RoomInfo": {
+        "Id": "rm01",
+        "RoomName": "Test Room",
+        "HelpContact": "555-555-5555",
+        "SystemType": "baseline",
+        "ShutdownHour": 23,
+        "ShutdownMinute": 30,
+        "Logic": {
+            "AppServiceLibrary": "",
+            "AppServiceClass": "",
+            "PresentationServiceLibrary": "",
+            "PresentationServiceClass": ""
+        }
+    },
+    "UserInterfaces": [
+        {
+            "RefId": "ui01",
+            "Id": "ui01",
+            "IpId": 3,
+            "Name": "TSW-770",
+            "Model": "TSW-770",
+            "Manufacturer": "Crestron",
+            "ClassName": "CrComLibUserInterface",
+            "Library": "CrComLibUi.dll",
+            "Sgd": "",
+            "DefaultActivity": "av-routing",
+            "Menu": [
+                {
+                    "Id": "menu01",
+                    "Name": "Basic Routing",
+                    "Visible": true,
+                    "Label": "Sources",
+                    "Icon": "routing",
+                    "Control": "av-routing"
+                },
+                {
+                    "Id": "menu02",
+                    "Name": "Displays",
+                    "Visible": true,
+                    "Label": "Display Controls",
+                    "Icon": "projector",
+                    "Control": "displays"
+                },
+                {
+                    "Id": "menu03",
+                    "Name": "Mics",
+                    "Visible": true,
+                    "Label": "Mics",
+                    "Icon": "mics",
+                    "Control": "mics"
+                },
+                {
+                    "Id": "menu04",
+                    "Name": "Audio Routing",
+                    "Visible": true,
+                    "Label": "Audio",
+                    "Icon": "note",
+                    "Control": "audio-matrix"
+                }
+            ],
+            "Tags": []
+        },
+        {
+            "RefId": "ui02",
+            "Id": "ui02",
+            "IpId": 112,
+            "Name": "UI Emulator (XPanel)",
+            "Model": "xpanel",
+            "ClassName": "CrComLibUserInterface",
+            "Library": "CrComLibUi.dll",
+            "Sgd": "",
+            "DefaultActivity": "av-routing",
+            "Menu": [
+                {
+                    "Id": "menu01",
+                    "Name": "Basic Routing",
+                    "Visible": true,
+                    "Label": "Sources",
+                    "Icon": "routing",
+                    "Control": "av-routing"
+                },
+                {
+                    "Id": "menu02",
+                    "Name": "Displays",
+                    "Visible": true,
+                    "Label": "Display Controls",
+                    "Icon": "projector",
+                    "Control": "displays"
+                },
+                {
+                    "Id": "menu03",
+                    "Name": "Mics",
+                    "Visible": true,
+                    "Label": "Mics",
+                    "Icon": "mics",
+                    "Control": "mics"
+                },
+                {
+                    "Id": "menu04",
+                    "Name": "Audio Routing",
+                    "Visible": true,
+                    "Label": "Audio",
+                    "Icon": "note",
+                    "Control": "audio-matrix"
+                }
+            ],
+            "Tags": ["xpanel"]
+        },
+        {
+            "RefId": "dashboard",
+            "Id": "dashboard",
+            "IpId": 64,
+            "Name": "Dashboard",
+            "Model": "xpanel",
+            "ClassName": "CrComLibUserInterface",
+            "Library": "CrComLibUi.dll",
+            "Sgd": "",
+            "DefaultActivity": "",
+            "Menu": [],
+            "Tags": ["xpanel", "dashboard"]
+        }
+    ],
+    "Displays": [
+        {
+            "RefId": "d05",
+            "Id": "disp01",
+            "Label": "CDE-55",
+            "Manufacturer": "ViewSonic",
+            "Model": "CDE55",
+            "Icon": "tv",
+            "Tags": [],
+            "HasScreen": false,
+            "RelayController": "",
+            "ScreenUpRelay": 1,
+            "ScreenDownRelay": 2,
+            "Connection": {
+                "Id": "con01",
+                "Transport": "Cdeg3DisplayTcpDotNet",
+                "Driver": "ViewSonicDisplays.dll",
+                "Host": "0.0.0.0",
+                "Port": 5000,
+                "MacAddress": "",
+                "Authentication": {
+                    "Id": "auth01",
+                    "UserName": "",
+                    "Password": "V00T9UZ3"
+                },
+                "ComSpec": {
+                    "Protocol": "rs232",
+                    "BaudRate": 9600,
+                    "DataBits": 8,
+                    "StopBits": 1,
+                    "HwHandshake": "none",
+                    "SwHandshake": "none",
+                    "Parity": "none"    
+                }
+            }
+        }
+    ],
+    "Routing": {
+        "RouteOnSourceSelect": true,
+        "StartupSource": "src01",
+        "Sources": [
+            {
+                "Id": "src01",
+                "Label": "PC",
+                "Icon": "computer",
+                "Control": "",
+                "Matrix": "rtr01",
+                "Input": 1,
+                "Tags": ["pc"]
+            },
+            {
+                "Id": "src03",
+                "Label": "HDMI",
+                "Icon": "hdmi",
+                "Control": "",
+                "Matrix": "rtr01",
+                "Input": 2,
+                "Tags": ["hdmi"]
+            }
+        ],
+        "Destinations": [
+            {
+                "Id": "DEST01",
+                "Label": "Main Video",
+                "Icon": "projector",
+                "Matrix": "rtr01",
+                "Output": 1,
+                "RoutingGroup": 0,
+                "Tags": []
+            }
+        ],
+        "MatrixData": [
+            {
+                "RefId": "avr01",
+                "Id": "rtr01",
+                "Label": "Kramer VP-440X",
+                "Model": "VP-440X",
+                "Manufacturer": "Kramer",
+                "ClassName": "KramerAvrTcp",
+                "Inputs": 5,
+                "Outputs": 1,
+                "Connection": {
+                    "Id": "con01",
+                    "Transport": "tcp",
+                    "Driver": "KramerAvrs.dll",
+                    "Host": "0.0.0.0",
+                    "Port": 5000,
+                    "Authentication": {
+                        "Id": "auth01",
+                        "UserName": "",
+                        "Password": ""
+                    },
+                    "ComSpec": {
+                        "Protocol": "rs232",
+                        "BaudRate": 115200,
+                        "DataBits": 8,
+                        "StopBits": 1,
+                        "HwHandshake": "none",
+                        "SwHandshake": "none",
+                        "Parity": "none"
+                    }
+                },
+                "Tags": []
+            }
+        ],
+        "MatrixEdges": []
+    },
+    "Audio": {
+        "Dsps": [
+            {
+                "RefId": "dsp01",
+                "Id": "dsp01",
+                "Manufacturer": "QSC",
+                "Model": "Core 110F",
+                "CoreId": 1,
+                "Dependencies": [],
+                "Presets": [
+                    {
+                        "Id": "startup",
+                        "Bank": "StartupShutdown",
+                        "Index": 1
+                    },
+                    {
+                        "Id": "shutdown",
+                        "Bank": "StartupShutdown",
+                        "Index": 2
+                    }
+                ],
+                "Connection": {
+                    "Id": "con02",
+                    "Transport": "QsysCoreDsp",
+                    "Driver": "QscDsps.dll",
+                    "Host": "0.0.0.0",
+                    "Port": 1710,
+                    "Authentication": {
+                        "Id": "auth02",
+                        "UserName": "",
+                        "Password": "1234"
+                    }
+                }
+            }
+        ],
+        "Channels": [
+            {
+                "Id": "chan01",
+                "DspId": "dsp01",
+                "LevelControlTag": "ZONE-01-LEVEL",
+                "MuteControlTag": "ZONE-01-MUTE",
+                "RouterControlTag": "ZONE-01-RTR",
+                "RouterIndex": 1,
+                "BankIndex": 1,
+                "LevelMin": 0,
+                "LevelMax": 100,
+                "Label": "Zone 1",
+                "Icon": "Volume",
+                "ZoneEnableToggles": [],
+                "Tags": ["output", "pgm", "header"]
+            },
+            {
+                "Id": "chan02",
+                "DspId": "dsp01",
+                "LevelControlTag": "ZONE-02-LEVEL",
+                "MuteControlTag": "ZONE-02-MUTE",
+                "RouterControlTag": "ZONE-02-RTR",
+                "RouterIndex": 1,
+                "BankIndex": 1,
+                "LevelMin": 0,
+                "LevelMax": 100,
+                "Label": "Zone 2",
+                "Icon": "Volume",
+                "ZoneEnableToggles": [],
+                "Tags": ["output"]
+            },
+            {
+                "Id": "chan03",
+                "DspId": "dsp01",
+                "LevelControlTag": "ZONE-03-LEVEL",
+                "MuteControlTag": "ZONE-03-MUTE",
+                "RouterControlTag": "ZONE-03-RTR",
+                "RouterIndex": 1,
+                "BankIndex": 1,
+                "LevelMin": 0,
+                "LevelMax": 100,
+                "Label": "Zone 3",
+                "Icon": "Volume",
+                "ZoneEnableToggles": [],
+                "Tags": ["output"]
+            },
+            {
+                "Id": "chan04",
+                "DspId": "dsp01",
+                "LevelControlTag": "SRC-01-LEVEL",
+                "MuteControlTag": "SRC-01-MUTE",
+                "RouterControlTag": "ZONE-02-RTR",
+                "RouterIndex": 1,
+                "BankIndex": 1,
+                "LevelMin": 0,
+                "LevelMax": 100,
+                "Label": "Input 1",
+                "Icon": "hdmi",
+                "ZoneEnableToggles": [],
+                "Tags": ["input", "chan01", "chan02", "chan03"]
+            },
+            {
+                "Id": "chan05",
+                "DspId": "dsp01",
+                "LevelControlTag": "SRC-02-LEVEL",
+                "MuteControlTag": "SRC-02-MUTE",
+                "RouterControlTag": "ZONE-03-RTR",
+                "RouterIndex": 2,
+                "BankIndex": 1,
+                "LevelMin": 0,
+                "LevelMax": 100,
+                "Label": "Input 2",
+                "Icon": "hdmi",
+                "ZoneEnableToggles": [],
+                "Tags": ["input", "chan01", "chan02", "chan03"]
+            },
+            {
+                "Id": "chan06",
+                "DspId": "dsp01",
+                "LevelControlTag": "MIC-01-LEVEL",
+                "MuteControlTag": "MIC-01-MUTE",
+                "RouterControlTag": "",
+                "BankIndex": 1,
+                "Label": "Wireless 1",
+                "Icon": "mic",
+                "ZoneEnableToggles": [],
+                "Tags": ["input", "microphone"]
+            },
+            {
+                "Id": "chan07",
+                "DspId": "dsp01",
+                "LevelControlTag": "MIC-02-LEVEL",
+                "MuteControlTag": "MIC-02-MUTE",
+                "RouterControlTag": "",
+                "BankIndex": 1,
+                "Label": "Wireless 2",
+                "Icon": "Volume",
+                "ZoneEnableToggles": [],
+                "Tags": ["input", "microphone"]
+            }
+        ]
+    },
+    "Cameras": [],
+    "CableBoxes": [],
+    "Blurays": [],
+    "LightingControllers": [],
+    "Endpoints": [
+        {
+            "RefId": "ep01",
+            "Id": "ep01",
+            "Port": 0,
+            "Host": "",
+            "Class": "processor",
+            "Relays": [1, 2],
+            "ComPorts": [1],
+            "IrPorts": [1]
+        }
+    ],
+    "VideoWalls": [],
+    "FusionInfo": {
+        "Id": "Fusion01",
+        "RoomName": "Baseline Test Room",
+        "GUID": "2509b931-14d1-4e89-a6a5-63c4dd3e3b7d",
+        "IpId": 48
+    }
+}
