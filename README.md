@@ -1,6 +1,9 @@
 # goblin-avf
 Crestron 4-series Control System AV Framework
 
+> [!NOTE]
+> Compiling may produce a *CS0162: Unreachable Code Detected* warning. This is in the Crestron libraries and not part of the plugin. It can be safely ignored until Crestron provides a fix.
+
 ## Plugin-based architecture
 - This framework provides an API for hardware and user interface library implementations.
 - The overall structure uses a plugin-based system where dependencies are created and injected during boot
