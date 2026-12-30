@@ -19,7 +19,7 @@ Crestron 4-series Control System AV Framework
 - The configuration service reads a JSON file (see documentation for examples) and creats a domain data
 object used when creating device connections.
 
-### Hardwar Service
+### Hardware Service
 - Creates device control objects from plugins and manages connection to hardware.
 
 ### UI Service
